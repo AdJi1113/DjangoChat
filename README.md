@@ -14,6 +14,6 @@ Backend: Django (Python)
 Database: SQLite
 Frontend: HTML, CSS, JavaScript
 
-👨‍💻 Author
-Ayoub DARKAOUI
-Engineering Student – Computer Science & Networks
+👨‍💻 Authors
+Ayoub DARKAOUI & Adnane Bouchehit
+Engineering Students - Computer Science and Networks
